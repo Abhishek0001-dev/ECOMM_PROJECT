@@ -1,0 +1,20 @@
+{
+  "name": "ecomm_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i ./style.css -o ./output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "flowbite": "^3.1.2",
+    "tailwindcss": "^4.1.12"
+  },
+  "devDependencies": {
+    "tailwindcss-motion": "^1.1.1"
+  }
+}
